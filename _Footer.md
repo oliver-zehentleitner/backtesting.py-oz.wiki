@@ -1,0 +1,2 @@
+[lucit-backtesting](https://github.com/LUCIT-Systems-and-Development/lucit-backtesting) and all other tools of [LUCIT](https://github.com/LUCIT-Systems-and-Development) are open source projects which welcomes contributions which can be anything from simple documentation fixes and reporting dead links to new features. To contribute follow 
+[this guide](https://github.com/LUCIT-Systems-and-Development/lucit-backtesting/blob/master/CONTRIBUTING.md).
